@@ -132,7 +132,7 @@ python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000
 |------|------|
 | `main.py` | FastAPI app, routes, Pydantic schemas, startup lifespan |
 | `database.py` | SQLite URL, engine, `SessionLocal`, `get_db` |
-| `models.py` | SQLAlchemy `Candidate` model |
+| `models.py` | SQLAlchemy `Candidate` model (plural filename; matches `from models import …` in `main.py` / `seed.py`) |
 | `seed.py` | Synthetic rows and `seed_if_empty` |
 | `requirements.txt` | Python dependencies |
 | `candidates.db` | SQLite database (created at runtime; optional to commit to git) |
